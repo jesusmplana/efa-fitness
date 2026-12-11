@@ -2,18 +2,16 @@
     <!-- Base application theme. -->
     <style name="Base.Theme.Efafitness" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
     </style>
-    <style name="AppTheme" parent="android:Theme.Material.Light.DarkActionBar">
-        <item name="android:colorPrimary">@color/azul</item>
-        <item name="android:colorPrimaryDark">@color/azul</item>
-        <item name="android:colorAccent">@color/turquesa</item>
+
+    <style name="AppTheme" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/azul</item>
+        <item name="colorPrimaryDark">@color/azul</item>
+        <item name="colorAccent">@color/turquesa</item>
         <item name="android:windowBackground">@color/crema</item>
     </style>
 
-    <style name="AppTheme.Portada" parent="AppTheme">
-        <item name="android:windowActionBar">false</item>
-        <item name="android:windowNoTitle">true</item>
+    <style name="AppTheme.Portada" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="android:windowBackground">@color/azul</item>
     </style>
 
