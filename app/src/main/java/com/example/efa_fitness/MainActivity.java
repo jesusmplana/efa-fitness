@@ -18,9 +18,9 @@ public class MainActivity extends AppCompatActivity {
 
         findViewById(R.id.btnActividades).setOnClickListener(v ->
                 startActivity(new Intent(this, ActividadesActivity.class)));
-//        findViewById(R.id.btnUbicacion).setOnClickListener(v ->
-//                startActivity(new Intent(this, UbicacionActivity.class)));
-//        findViewById(R.id.btnAcerca).setOnClickListener(v ->
-//                startActivity(new Intent(this, AcercaDeActivity.class)));
+        findViewById(R.id.btnUbicacion).setOnClickListener(v ->
+                startActivity(new Intent(this, UbicacionActivity.class)));
+        findViewById(R.id.btnAcerca).setOnClickListener(v ->
+                startActivity(new Intent(this, AcercaDeActivity.class)));
     }
 }
