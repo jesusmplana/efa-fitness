@@ -2,4 +2,12 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="azul">#0B2E4A</color>
+    <color name="turquesa">#00858A</color>
+    <color name="naranja">#F26B43</color>
+    <color name="amarillo">#F2A541</color>
+    <color name="crema">#FDF6EC</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="gris">#5F6B73</color>
+    <color name="chip">#D8ECEC</color>
 </resources>

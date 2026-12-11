@@ -1,3 +1,52 @@
 <resources>
-    <string name="app_name">efa-fitness</string>
+    <string name="app_name">efa_fitness</string>
+    <string name="header_AcercaDe">Acerca de la app</string>
+    <string name="Titulo_EFA_AcercaDe">EFA</string>
+    <string name="descripcion_portada">Dos personas corriendo</string>
+    <string name="btn_actividades">Actividades</string>
+    <string name="btn_ubicacion">Ubicación actual</string>
+    <string name="btn_acerca">Acerca de la app</string>
+    <string name="Titulo_Fitness">Fitness</string>
+    <string name="Version_App">Versión 1.0</string>
+    <string name="Titulo_Propósito">Propósito</string>
+    <string name="titulo_actividades">Actividades deportivas</string>
+    <string name="titulo_ubicacion">Ubicación actual</string>
+    <string name="titulo_acerca">Acerca de</string>
+    <string name="has_pulsado">Has pulsado: %1$s</string>
+    <string name="Descripcion_Proposito_AcercaDe">Aplicación educativa para consultar, registrar y gestionar actividades deportivas, además de conocer tu ubicación actual.</string>
+    <string name="CentroEducacion_EFAMoratalaz">EFA Moratalaz</string>
+    <string name="Asignatura_MultimediaYMóviles"><![CDATA[Programación Multimedia&#10;y Dispositivos Móviles]]></string>
+    <string name="BtnVolver">Volver</string>
+    <string name="Header_Ubicacion">Ubicacion Actual</string>
+    <string name="btn_obtenerUbicacion">Obtener ubicación actual</string>
+    <string name="txt_resultadosUbicacion">Resultados de la ubicación</string>
+    <string name="txt_esperandoUbicacion">Esperando ubicación...</string>
+    <string-array name="nombres">
+        <item>Carrera</item>
+        <item>Ciclismo</item>
+        <item>Musculación</item>
+        <item>Yoga</item>
+    </string-array>
+
+    <string-array name="descripciones">
+        <item>Mejora la resistencia cardiovascular.</item>
+        <item>Fortalece piernas y corazón con bajo impacto.</item>
+        <item>Entrenamiento para aumentar la masa muscular.</item>
+        <item>Mejora la flexibilidad y reduce el estrés.</item>
+    </string-array>
+
+    <string-array name="categorias">
+        <item>Cardio</item>
+        <item>Fuerza</item>
+        <item>Bienestar</item>
+        <item>Deporte de equipo</item>
+    </string-array>
+
+    <!-- Categoría de cada actividad inicial (posición en "categorias") -->
+    <integer-array name="categoria_inicial" translatable="false">
+        <item>0</item>
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </integer-array>
 </resources>
